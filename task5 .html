@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Static GitHub Pages Website</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f4f4;
+            animation: fadeIn 0.9s ease-in;
+        }
+
+        /* Fade-in animation */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        header {
+            background: #1d87ff;
+            color: #fff;
+            padding: 16px 0 8px;
+            text-align: center;
+        }
+
+        header nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: 500;
+        }
+
+        header nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 24px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+        }
+
+        /* Button with animation */
+        button {
+            padding: 10px 16px;
+            background: #1d87ff;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s ease-in-out;
+        }
+
+        button:hover {
+            background: #145ba6;
+            transform: scale(1.05);
+        }
+
+        #output {
+            margin-top: 15px;
+            font-weight: bold;
+            color: #007700;
+            transition: 0.4s ease;
+        }
+
+        footer {
+            background: #222;
+            color: #eee;
+            text-align: center;
+            padding: 16px 0;
+            margin-top: 40px;
+        }
+    </style>
+
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>My Portfolio Site</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <section>
+            <h2>Welcome!</h2>
+            <p>This website is deployed for free using GitHub Pages. Edit this area for your info or demo.</p>
+
+            <button onclick="showMsg()">Click Me</button>
+            <p id="output"></p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2025 Your Name — Made for Internship Submission
+    </footer>
+
+    <script>
+        function showMsg() {
+            let out = document.getElementById('output');
+            out.style.opacity = 0; // fade-out
+
+            setTimeout(() => {
+                out.textContent = "✨ Button Clicked Successfully! JavaScript Working Perfectly ✨";
+                out.style.opacity = 1; // fade-in
+            }, 200);
+        }
+
+        function validateEmail(email) {
+            const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return re.test(email);
+        }
+    </script>
+
+</body>
+</html>
